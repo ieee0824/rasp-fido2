@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-labelledby="title desc">
+  <title id="title">Zero W の GPIO17（物理11番）</title>
+  <desc id="desc">部品面を上、microSDを左、HDMIとUSBを下に置く。上部の小さな穴の下の列を、四角い1番から数えて6個目。</desc>
+  <defs>
+    <circle id="pin" r="10" fill="#14352e" stroke="#f1cd77" stroke-width="5"/>
+    <circle id="mount" r="21" fill="#f6f7ef" stroke="#b5d1b8" stroke-width="5"/>
+  </defs>
+  <rect width="1080" height="550" fill="#f6f7ef"/>
+  <g font-family="Helvetica Neue,Hiragino Sans,sans-serif" font-weight="bold">
+    <text x="46" y="52" font-size="30" fill="#153c35">Zero W　部品面を上にして見る</text>
+    <text x="1034" y="52" text-anchor="end" font-size="24" fill="#153c35">内側の列・左から6個目</text>
+    <rect x="40" y="84" width="1000" height="426" rx="46" fill="#136447"/>
+    <g transform="translate(160,118)">
+      <rect x="-23" y="-19" width="806" height="78" rx="14" fill="#0a4d39" stroke="#70a582" stroke-width="2"/>
+      <use xlink:href="#pin"/>
+      <rect x="-12" y="28" width="24" height="24" fill="#f1cd77"/>
+      <circle cy="40" r="7" fill="#14352e"/>
+      <use xlink:href="#pin" x="40"/><use xlink:href="#pin" x="40" y="40"/>
+      <use xlink:href="#pin" x="80"/><use xlink:href="#pin" x="80" y="40"/>
+      <use xlink:href="#pin" x="120"/><use xlink:href="#pin" x="120" y="40"/>
+      <use xlink:href="#pin" x="160"/><use xlink:href="#pin" x="160" y="40"/>
+      <use xlink:href="#pin" x="200"/><use xlink:href="#pin" x="200" y="40"/>
+      <use xlink:href="#pin" x="240"/><use xlink:href="#pin" x="240" y="40"/>
+      <use xlink:href="#pin" x="280"/><use xlink:href="#pin" x="280" y="40"/>
+      <use xlink:href="#pin" x="320"/><use xlink:href="#pin" x="320" y="40"/>
+      <use xlink:href="#pin" x="360"/><use xlink:href="#pin" x="360" y="40"/>
+      <use xlink:href="#pin" x="400"/><use xlink:href="#pin" x="400" y="40"/>
+      <use xlink:href="#pin" x="440"/><use xlink:href="#pin" x="440" y="40"/>
+      <use xlink:href="#pin" x="480"/><use xlink:href="#pin" x="480" y="40"/>
+      <use xlink:href="#pin" x="520"/><use xlink:href="#pin" x="520" y="40"/>
+      <use xlink:href="#pin" x="560"/><use xlink:href="#pin" x="560" y="40"/>
+      <use xlink:href="#pin" x="600"/><use xlink:href="#pin" x="600" y="40"/>
+      <use xlink:href="#pin" x="640"/><use xlink:href="#pin" x="640" y="40"/>
+      <use xlink:href="#pin" x="680"/><use xlink:href="#pin" x="680" y="40"/>
+      <use xlink:href="#pin" x="720"/><use xlink:href="#pin" x="720" y="40"/>
+      <use xlink:href="#pin" x="760"/><use xlink:href="#pin" x="760" y="40"/>
+      <circle cx="200" cy="40" r="17" fill="#ff5535" stroke="white" stroke-width="4"/>
+      <circle cx="200" cy="40" r="6" fill="white"/>
+      <g font-size="20" fill="white" text-anchor="middle">
+        <text x="0" y="87">1</text><text x="40" y="87">3</text><text x="80" y="87">5</text><text x="120" y="87">7</text><text x="160" y="87">9</text>
+      </g>
+    </g>
+    <use xlink:href="#mount" x="93" y="137"/><use xlink:href="#mount" x="987" y="137"/>
+    <use xlink:href="#mount" x="93" y="457"/><use xlink:href="#mount" x="987" y="457"/>
+    <path d="M15 262 H145 V371 H15Z" fill="#203831"/>
+    <rect x="48" y="240" width="157" height="147" rx="9" fill="#dde2db"/>
+    <text x="126" y="322" fill="#17322e" text-anchor="middle" font-size="27">microSD</text>
+    <path d="M360 182 L337 215 H353 V242 H367 V215 H383Z" fill="white"/>
+    <rect x="251" y="235" width="565" height="99" rx="16" fill="#fff7e4"/>
+    <text x="281" y="277" fill="#ba351c" font-size="32">GPIO17　物理11番</text>
+    <text x="282" y="312" fill="#14352e" font-size="23">赤い印の穴の金属部分にだけ触れる</text>
+    <rect x="969" y="227" width="76" height="144" rx="5" fill="#c6cec6"/>
+    <rect x="1008" y="227" width="24" height="144" fill="#283935"/>
+    <g fill="#dde2db">
+      <rect x="189" y="405" width="196" height="121" rx="8"/>
+      <rect x="618" y="432" width="128" height="94" rx="8"/>
+      <rect x="803" y="432" width="128" height="94" rx="8"/>
+    </g>
+    <g fill="#14352e" text-anchor="middle" font-size="24">
+      <text x="287" y="475">mini HDMI</text><text x="682" y="489">USB</text><text x="867" y="489">PWR IN</text>
+    </g>
+    <text x="682" y="411" text-anchor="middle" font-size="20" fill="white">Macへ</text>
+  </g>
+</svg>

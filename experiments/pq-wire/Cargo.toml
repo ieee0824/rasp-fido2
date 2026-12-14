@@ -1,0 +1,12 @@
+[package]
+name = "pq-wire"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+ml-dsa = { version = "0.1.3", default-features = false, features = ["zeroize"] }
+
+[dev-dependencies]
+minicbor = { version = "2", features = ["std"] }
+sha2 = "0.11"

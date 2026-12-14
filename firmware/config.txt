@@ -1,0 +1,9 @@
+# Raspberry Pi Zero W (BCM2835, ARMv6), no Linux or device tree.
+kernel=kernel.img
+kernel_address=0x8000
+device_tree=
+disable_commandline_tags=1
+disable_splash=1
+boot_delay=0
+enable_uart=1
+init_uart_clock=48000000

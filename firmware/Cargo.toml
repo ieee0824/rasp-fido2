@@ -1,0 +1,27 @@
+[package]
+name = "zero-w"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+fido-core = { path = "../core" }
+zeroize = { version = "1.9", default-features = false }
+
+[features]
+pq = []
+touch = []
+persist = []
+bound = ["touch", "persist"]
+otp = ["bound"]
+otp-migrate = ["otp"]
+qemu-wrong-otp = ["qemu-test", "otp"]
+qemu-empty-otp = ["qemu-test", "otp"]
+qemu-other = ["qemu-test","bound"]
+qemu-test = []
+
+[[bin]]
+name = "zero-w"
+path = "src/main.rs"
+test = false
+bench = false

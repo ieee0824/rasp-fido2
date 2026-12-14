@@ -1,0 +1,25 @@
+target/
+/dist/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+
+# Local credentials, authenticator state and test registrations
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+[Ff][Ii][Dd][Oo]2[Kk][Ee][Yy].[Bb][Ii][Nn]
+*.[Cc][Bb][Oo][Rr]
+
+# SD card images, firmware packages and local logs
+*.[Ii][Mm][Gg]
+*.bin
+*.elf
+*.dat
+*.zip
+*.log
